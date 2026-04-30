@@ -9,7 +9,7 @@ const geistMono = Geist_Mono({subsets:['latin'],variable:'--font-mono'});
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
-  title: "Kanban Todo",
+  title: "Markdown Specialist",
   description: "Kanban board application",
 };
 
